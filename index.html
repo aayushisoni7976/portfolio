@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aayushi Soni | Cybersecurity Student & Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'cyber-blue': '#0ea5e9',
+                        'cyber-dark': '#0f172a',
+                        'cyber-teal': '#2dd4bf',
+                        'cyber-purple': '#8b5cf6',
+                    },
+                    fontFamily: {
+                        'poppins': ['Poppins', 'sans-serif'],
+                        'raleway': ['Raleway', 'sans-serif'],
+                    },
+                    animation: {
+                        'float': 'float 3s ease-in-out infinite',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        }
+        .cyber-gradient-text {
+            background: linear-gradient(90deg, #0ea5e9 0%, #2dd4bf 50%, #8b5cf6 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .skill-card {
+            transition: all 0.3s ease;
+            border-left: 3px solid #0ea5e9;
+        }
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(14, 165, 233, 0.2);
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            width: 60%;
+            height: 3px;
+            background: linear-gradient(90deg, #0ea5e9, #2dd4bf);
+            bottom: -8px;
+            left: 20%;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-100 font-poppins">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 gradient-bg shadow-lg">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="#" class="text-2xl font-bold font-raleway">
+                    <span class="cyber-gradient-text">Aayushi Soni</span>
+                </a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="hover:text-cyber-teal transition-colors">Home</a>
+                    <a href="#about" class="hover:text-cyber-teal transition-colors">About</a>
+                    <a href="#skills" class="hover:text-cyber-teal transition-colors">Skills</a>
+                    <a href="#education" class="hover:text-cyber-teal transition-colors">Education</a>
+                    <a href="#contact" class="hover:text-cyber-teal transition-colors">Contact</a>
+                </div>
+                <button id="mobile-menu-button" class="md:hidden">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 space-y-4">
+                <a href="#home" class="block hover:text-cyber-teal transition-colors">Home</a>
+                <a href="#about" class="block hover:text-cyber-teal transition-colors">About</a>
+                <a href="#skills" class="block hover:text-cyber-teal transition-colors">Skills</a>
+                <a href="#education" class="block hover:text-cyber-teal transition-colors">Education</a>
+                <a href="#contact" class="block hover:text-cyber-teal transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-24 pb-16 gradient-bg">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <div class="relative">
+                        <div class="absolute -top-4 -left-4 w-32 h-32 bg-cyber-purple opacity-20 rounded-full animate-pulse"></div>
+                        <div class="absolute -bottom-4 -right-4 w-24 h-24 bg-cyber-teal opacity-20 rounded-full animate-pulse-slow"></div>
+                        <h1 class="text-4xl md:text-5xl font-bold font-raleway mb-4">
+                            Aspiring <span class="cyber-gradient-text">Cyber Security</span> Professional
+                        </h1>
+                        <h2 class="text-2xl md:text-3xl text-cyber-teal mb-6">
+                            Full-Stack Developer | BCA Student at LPU
+                        </h2>
+                        <p class="text-gray-300 mb-8 text-lg">
+                            Bridging the gap between development and security to create applications that are not just functional, but inherently secure.
+                        </p>
+                        <div class="flex space-x-4">
+                            <a href="#contact" class="bg-cyber-blue hover:bg-cyber-teal text-white font-semibold py-3 px-6 rounded-lg transition-all duration-300 transform hover:scale-105">
+                                Get In Touch
+                            </a>
+                            <a href="#skills" class="border border-cyber-blue text-cyber-blue hover:bg-cyber-blue hover:text-white font-semibold py-3 px-6 rounded-lg transition-all duration-300">
+                                View Skills
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <div class="relative w-64 h-64 md:w-80 md:h-80">
+                        <div class="absolute inset-0 bg-gradient-to-r from-cyber-blue to-cyber-teal rounded-full opacity-20 blur-xl"></div>
+                        <div class="relative w-full h-full rounded-full overflow-hidden border-4 border-cyber-blue/30">
+                            <div class="w-full h-full bg-gradient-to-br from-cyber-dark to-gray-800 flex items-center justify-center">
+                                <i class="fas fa-user-shield text-8xl text-cyber-teal animate-float"></i>
+                            </div>
+                        </div>
+                        <div class="absolute -bottom-2 -right-2 w-16 h-16 bg-cyber-purple rounded-full flex items-center justify-center">
+                            <i class="fas fa-code text-2xl text-white"></i>
+                        </div>
+                        <div class="absolute -top-2 -left-2 w-12 h-12 bg-cyber-teal rounded-full flex items-center justify-center">
+                            <i class="fas fa-shield-alt text-xl text-white"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 font-raleway section-title">About Me</h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-gray-900 rounded-xl p-8 shadow-xl border border-gray-700">
+                    <p class="text-gray-300 text-lg leading-relaxed mb-6">
+                        Hi, I'm <span class="text-cyber-teal font-semibold">Aayushi Soni</span>, a first-year BCA (Cyber Security) student at 
+                        <span class="text-cyber-blue font-semibold">Lovely Professional University</span>. Originally from Rajasthan, I am a tech enthusiast 
+                        driven by the logic of code and the challenge of digital defense.
+                    </p>
+                    <p class="text-gray-300 text-lg leading-relaxed">
+                        Currently, I'm bridging the gap between development and security. I have a solid foundation in 
+                        <span class="text-cyber-teal font-semibold">C, Python, and JavaScript</span>, and I am actively expanding my toolkit into 
+                        <span class="text-cyber-blue font-semibold">Full-Stack Development, Java, and Data Structures & Algorithms (DSA)</span>. 
+                        My goal is to build applications that are not just functional and user-friendly, but inherently secure from the ground up.
+                    </p>
+                    <div class="mt-8 flex flex-wrap gap-4">
+                        <div class="flex items-center bg-gray-800 px-4 py-2 rounded-lg">
+                            <i class="fas fa-university text-cyber-blue mr-2"></i>
+                            <span>LPU University</span>
+                        </div>
+                        <div class="flex items-center bg-gray-800 px-4 py-2 rounded-lg">
+                            <i class="fas fa-map-marker-alt text-cyber-teal mr-2"></i>
+                            <span>Rajasthan, India</span>
+                        </div>
+                        <div class="flex items-center bg-gray-800 px-4 py-2 rounded-lg">
+                            <i class="fas fa-birthday-cake text-cyber-purple mr-2"></i>
+                            <span>18 Years Old</span>
+                        </div>
+                        <div class="flex items-center bg-gray-800 px-4 py-2 rounded-lg">
+                            <i class="fas fa-graduation-cap text-cyber-blue mr-2"></i>
+                            <span>BCA Cyber Security</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16 gradient-bg">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 font-raleway section-title">Technical Skills</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <!-- Core Languages -->
+                <div class="skill-card bg-gray-800 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-lg bg-cyber-blue/20 flex items-center justify-center mr-4">
+                            <i class="fas fa-code text-2xl text-cyber-blue"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">Core Languages</h3>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-cyber-blue/30 text-cyber-blue px-3 py-1 rounded-full">C Programming</span>
+                        <span class="bg-cyber-teal/30 text-cyber-teal px-3 py-1 rounded-full">Python</span>
+                        <span class="bg-cyber-purple/30 text-cyber-purple px-3 py-1 rounded-full">JavaScript</span>
+                    </div>
+                    <p class="text-gray-400 mt-4">Solid foundation in programming fundamentals and logic building.</p>
+                </div>
+
+                <!-- Currently Learning -->
+                <div class="skill-card bg-gray-800 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-lg bg-cyber-teal/20 flex items-center justify-center mr-4">
+                            <i class="fas fa-graduation-cap text-2xl text-cyber-teal"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">Currently Learning</h3>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-cyber-blue/30 text-cyber-blue px-3 py-1 rounded-full">Full-Stack Dev</span>
+                        <span class="bg-cyber-teal/30 text-cyber-teal px-3 py-1 rounded-full">Java</span>
+                        <span class="bg-cyber-purple/30 text-cyber-purple px-3 py-1 rounded-full">DSA</span>
+                    </div>
+                    <p class="text-gray-400 mt-4">Expanding my development toolkit and problem-solving abilities.</p>
+                </div>
+
+                <!-- Cybersecurity Focus -->
+                <div class="skill-card bg-gray-800 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-lg bg-cyber-purple/20 flex items-center justify-center mr-4">
+                            <i class="fas fa-shield-alt text-2xl text-cyber-purple"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">Cybersecurity Focus</h3>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-cyber-blue/30 text-cyber-blue px-3 py-1 rounded-full">Secure Coding</span>
+                        <span class="bg-cyber-teal/30 text-cyber-teal px-3 py-1 rounded-full">Network Security</span>
+                        <span class="bg-cyber-purple/30 text-cyber-purple px-3 py-1 rounded-full">Digital Defense</span>
+                    </div>
+                    <p class="text-gray-400 mt-4">Building applications with security as a fundamental component.</p>
+                </div>
+            </div>
+
+            <!-- Skill Progress -->
+            <div class="max-w-4xl mx-auto">
+                <h3 class="text-2xl font-bold mb-6 text-center">Skill Proficiency</h3>
+                <div class="space-y-6">
+                    <div>
+                        <div class="flex justify-between mb-1">
+                            <span class="font-medium">C Programming</span>
+                            <span class="text-cyber-blue">85%</span>
+                        </div>
+                        <div class="w-full bg-gray-700 rounded-full h-2.5">
+                            <div class="bg-cyber-blue h-2.5 rounded-full" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-1">
+                            <span class="font-medium">Python</span>
+                            <span class="text-cyber-teal">80%</span>
+                        </div>
+                        <div class="w-full bg-gray-700 rounded-full h-2.5">
+                            <div class="bg-cyber-teal h-2.5 rounded-full" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-1">
+                            <span class="font-medium">JavaScript</span>
+                            <span class="text-cyber-purple">75%</span>
+                        </div>
+                        <div class="w-full bg-gray-700 rounded-full h-2.5">
+                            <div class="bg-cyber-purple h-2.5 rounded-full" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-1">
+                            <span class="font-medium">Full-Stack Development</span>
+                            <span class="text-cyber-blue">60%</span>
+                        </div>
+                        <div class="w-full bg-gray-700 rounded-full h-2.5">
+                            <div class="bg-cyber-blue h-2.5 rounded-full" style="width: 60%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-16 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 font-raleway section-title">Education & Background</h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="relative">
+                    <!-- Timeline line -->
+                    <div class="absolute left-4 md:left-1/2 transform md:-translate-x-1/2 h-full w-1 bg-gradient-to-b from-cyber-blue to-cyber-teal"></div>
+                    
+                    <!-- Timeline items -->
+                    <div class="space-y-12">
+                        <!-- Current Education -->
+                        <div class="relative flex items-center">
+                            <div class="hidden md:block md:w-1/2"></div>
+                            <div class="z-10 flex items-center justify-center w-10 h-10 bg-cyber-blue rounded-full">
+                                <i class="fas fa-university text-white"></i>
+                            </div>
+                            <div class="ml-8 md:ml-0 md:w-1/2 md:pl-12">
+                                <div class="bg-gray-900 p-6 rounded-xl shadow-lg border border-gray-700">
+                                    <div class="flex items-center mb-2">
+                                        <h3 class="text-xl font-bold text-cyber-teal">Lovely Professional University</h3>
+                                        <span class="ml-auto bg-cyber-blue text-white text-sm px-3 py-1 rounded-full">Current</span>
+                                    </div>
+                                    <p class="text-gray-400 mb-2">BCA in Cyber Security (2023 - 2026)</p>
+                                    <p class="text-gray-300">First-year student specializing in cybersecurity, learning to integrate security principles with software development.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Origin -->
+                        <div class="relative flex items-center">
+                            <div class="z-10 flex items-center justify-center w-10 h-10 bg-cyber-teal rounded-full">
+                                <i class="fas fa-map-marker-alt text-white"></i>
+                            </div>
+                            <div class="ml-8 md:w-1/2 md:pr-12">
+                                <div class="bg-gray-900 p-6 rounded-xl shadow-lg border border-gray-700">
+                                    <h3 class="text-xl font-bold text-cyber-teal mb-2">Rajasthan, India</h3>
+                                    <p class="text-gray-400 mb-2">Hometown & Origin</p>
+                                    <p class="text-gray-300">Born and raised in Rajasthan, with a passion for technology that led me to pursue cybersecurity at the university level.</p>
+                                </div>
+                            </div>
+                            <div class="hidden md:block md:w-1/2"></div>
+                        </div>
+
+                        <!-- Career Goals -->
+                        <div class="relative flex items-center">
+                            <div class="hidden md:block md:w-1/2"></div>
+                            <div class="z-10 flex items-center justify-center w-10 h-10 bg-cyber-purple rounded-full">
+                                <i class="fas fa-bullseye text-white"></i>
+                            </div>
+                            <div class="ml-8 md:ml-0 md:w-1/2 md:pl-12">
+                                <div class="bg-gray-900 p-6 rounded-xl shadow-lg border border-gray-700">
+                                    <h3 class="text-xl font-bold text-cyber-teal mb-2">Career Aspirations</h3>
+                                    <p class="text-gray-400 mb-2">Secure Application Developer</p>
+                                    <p class="text-gray-300">Aiming to become a developer who creates inherently secure applications, bridging the gap between software development and cybersecurity practices.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 gradient-bg">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 font-raleway section-title">Get In Touch</h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                    <!-- Contact Info -->
+                    <div>
+                        <h3 class="text-2xl font-bold mb-6">Let's Connect</h3>
+                        <p class="text-gray-300 mb-8">
+                            I'm always open to discussing cybersecurity, development opportunities, or potential collaborations. Feel free to reach out!
+                        </p>
+                        <div class="space-y-6">
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 rounded-lg bg-cyber-blue/20 flex items-center justify-center mr-4">
+                                    <i class="fas fa-user text-xl text-cyber-blue"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Aayushi Soni</h4>
+                                    <p class="text-gray-400">Cybersecurity Student & Developer</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 rounded-lg bg-cyber-teal/20 flex items-center justify-center mr-4">
+                                    <i class="fas fa-university text-xl text-cyber-teal"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Education</h4>
+                                    <p class="text-gray-400">BCA Cyber Security, LPU University</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 rounded-lg bg-cyber-purple/20 flex items-center justify-center mr-4">
+                                    <i class="fas fa-map-marker-alt text-xl text-cyber-purple"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Location</h4>
+                                    <p class="text-gray-400">Rajasthan, India</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Form -->
+                    <div>
+                        <div class="bg-gray-900 p-8 rounded-xl shadow-xl border border-gray-700">
+                            <h3 class="text-2xl font-bold mb-6">Send a Message</h3>
+                            <form id="contactForm" class="space-y-6">
+                                <div>
+                                    <label for="name" class="block text-gray-300 mb-2">Your Name</label>
+                                    <input type="text" id="name" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:border-cyber-blue" placeholder="Enter your name">
+                                </div>
+                                <div>
+                                    <label for="email" class="block text-gray-300 mb-2">Your Email</label>
+                                    <input type="email" id="email" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:border-cyber-blue" placeholder="Enter your email">
+                                </div>
+                                <div>
+                                    <label for="message" class="block text-gray-300 mb-2">Your Message</label>
+                                    <textarea id="message" rows="4" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:border-cyber-blue" placeholder="Enter your message"></textarea>
+                                </div>
+                                <button type="submit" class="w-full bg-gradient-to-r from-cyber-blue to-cyber-teal text-white font-bold py-3 rounded-lg hover:opacity-90 transition-opacity">
+                                    Send Message
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-8">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <h3 class="text-2xl font-bold font-raleway">
+                        <span class="cyber-gradient-text">Aayushi Soni</span>
+                    </h3>
+                    <p class="text-gray-400">Cybersecurity Student & Developer</p>
+                </div>
+                <div class="flex space-x-6 mb-4 md:mb-0">
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-cyber-blue transition-colors">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-cyber-teal transition-colors">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-cyber-purple transition-colors">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </div>
+                <div class="text-gray-400 text-center md:text-right">
+                    <p>&copy; 2023 Aayushi Soni. All rights reserved.</p>
+                    <p class="text-sm mt-1">Designed with HTML, Tailwind CSS & <i class="fas fa-heart text-red-500"></i></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Form submission
+        const contactForm = document.getElementById('contactForm');
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Thank you for your message! I will get back to you soon.');
+            contactForm.reset();
+        });
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
